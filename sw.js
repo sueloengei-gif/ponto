@@ -1,5 +1,5 @@
 // Ponto Suelo — service worker: abre o app sem internet e envia as batidas guardadas.
-var VERSAO = 'ponto-v1';
+var VERSAO = 'ponto-v2';
 var ARQUIVOS = ['./', 'index.html', 'fila.js', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png'];
 importScripts('fila.js');
 
